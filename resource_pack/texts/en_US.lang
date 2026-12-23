@@ -1,0 +1,5 @@
+pack.name=X Ray ${version}
+pack.description=Holding a filled map permanently removes surrounding rock to expose ores.
+commands.bizcub.x_ray.description=Toggle block removal for all players
+bizcub.x_ray.on=X Ray is on for everyone. Holding a filled map in either hand permanently removes blocks.
+bizcub.x_ray.off=X Ray is off for everyone.
