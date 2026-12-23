@@ -1,2 +1,2 @@
-pack.name=X Ray ${version}
+pack.name=X Ray
 pack.description=Holding a filled map permanently removes surrounding rock to expose ores.

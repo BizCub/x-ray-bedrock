@@ -1,4 +1,4 @@
-pack.name=X Ray ${version}
+pack.name=X Ray
 pack.description=Заполненная карта навсегда удаляет породу вокруг игрока, открывая руды.
 commands.bizcub.x_ray.description=Включить или отключить удаление блоков для всех игроков
 bizcub.x_ray.on=X Ray включён для всех. Заполненная карта в любой руке удаляет блоки навсегда.
