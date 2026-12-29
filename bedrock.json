@@ -5,7 +5,7 @@
     "BizCub"
   ],
   "githubRepository": "BizCub/x-ray-bedrock",
-  "curseforgeProjectId": null,
+  "curseforgeProjectId": 1916909,
   "dependencies": {
     "@minecraft/server": "2.12.0"
   },
